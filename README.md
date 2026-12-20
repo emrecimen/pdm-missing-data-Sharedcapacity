@@ -34,7 +34,7 @@ The demand-to-capacity index of the deployment fleet uses the true residual live
 
 | File | Description |
 |---|---|
-| `pdm_missing_data_Sharedcapacity_revision.ipynb` | Experiment notebook: runs all experiments and produces the tables and figures. |
+| `pdm_missing_data_Sharedcapacity.ipynb` | Experiment notebook: runs all experiments and produces the tables and figures. |
 
 ## Data
 
@@ -75,17 +75,7 @@ If a grid in `REV` or `CONFIG` is changed, delete `results_revision.csv` and the
 
 Everything is written to `OUT_DIR`.
 
-| File or folder | Content |
-|---|---|
-| `results_raw.csv` | One row per model and block of steps 1–6. |
-| `summary_main.csv`, `summary_shift.csv`, `by_mechanism.csv`, `by_rate.csv`, `sensitivity_*.csv`, and further CSV files | Summaries of steps 1–6. |
-| `SUMMARY_FOR_PAPER.json` | Summary of steps 1–6, with the package versions of the run. |
-| `results_revision.csv` | One row per evaluation of the additional experiments (column `exp`: `alt_models`, `pressure`, `shift`, `reg_lambda`). |
-| `rev_alt_models_*.csv`, `rev_pressure_*.csv`, `rev_shift_summary.csv`, `rev_reglambda_*.csv` | Summaries of the additional experiments. |
-| `rev_fit_times.csv`, `rev_planner_solve_times.csv` | Training times and planner solve times. |
-| `SUMMARY_REVISION.json` | Summary of the additional experiments, with consistency checks against the earlier results. |
-| `rev_predictions/` | Cached predictions of the additional experiments. |
-| `paper/tables/`, `paper/figs/` | Table bodies (`.tex`) and figures (`.pdf`) of the paper; files of the additional experiments start with `tab_rev_` and `rev_`. |
+
 
 ## Citation
 
